@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CineWave - Ticket Booking</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div id="app">
+        <div class="header-wrapper">
+            <!-- Primary Header -->
+            <header class="primary-header">
+                <div class="header-left">
+                    <a href="#" class="logo" id="nav-home">CineWave</a>
+                    <div class="search-bar">
+                        <span style="color:var(--text-muted)">🔍</span>
+                        <input type="text" placeholder="Search for Movies, Events, Plays, Sports and Activities">
+                    </div>
+                </div>
+                <div class="header-right">
+                    <div class="location-picker" onclick="detectLocation()">
+                        <span id="current-location">Chennai</span> <span>▼</span>
+                    </div>
+                    <button class="btn-signin" id="nav-bookings">My Bookings</button>
+                    <button class="btn-signin" id="nav-staff" style="background: #333;">Staff Portal</button>
+                </div>
+            </header>
+            
+            <!-- Secondary Header -->
+            <div class="secondary-header">
+                <div class="secondary-nav">
+                    <a href="#" id="nav-movies">Movies</a>
+                    <a href="#">Stream</a>
+                    <a href="#">Events</a>
+                    <a href="#">Plays</a>
+                    <a href="#">Sports</a>
+                    <a href="#">Activities</a>
+                </div>
+                <div class="secondary-nav">
+                    <a href="#">ListYourShow</a>
+                    <a href="#">Corporates</a>
+                    <a href="#">Offers</a>
+                    <a href="#">Gift Cards</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Main Content Area -->
+        <main id="main-content">
+            <!-- Content injected here -->
+        </main>
+        
+        <!-- Premiere Section (Mock Footer) -->
+        <div class="premiere-section">
+            <div class="container">
+                <div style="display:flex; align-items:center; gap: 1rem; margin-bottom: 2rem;">
+                    <div style="background: var(--primary-color); border-radius: 50%; width: 40px; height: 40px; display:flex; align-items:center; justify-content:center;">▶</div>
+                    <div>
+                        <h2>PREMIERE</h2>
+                        <p style="color: #ccc; font-size: 0.9rem;">Watch new movies at home, every Friday</p>
+                    </div>
+                </div>
+                <h2>Premieres</h2>
+                <p style="color: #ccc; font-size: 0.9rem; margin-bottom: 1.5rem;">Brand new releases every Friday</p>
+                <div class="movie-grid" style="margin-bottom:0;">
+                    <!-- Static premiere mock movies -->
+                    <div>
+                        <img src="https://placehold.co/500x750/3f3f46/FFFFFF/png?text=Gringo&font=Roboto" style="width:100%; border-radius:8px; aspect-ratio: 2/3; object-fit: cover;">
+                        <div class="movie-title">Gringo</div>
+                        <div class="movie-genre">English</div>
+                    </div>
+                    <div>
+                        <img src="https://placehold.co/500x750/991b1b/FFFFFF/png?text=Evil+Dead&font=Roboto" style="width:100%; border-radius:8px; aspect-ratio: 2/3; object-fit: cover;">
+                        <div class="movie-title">Evil Dead</div>
+                        <div class="movie-genre">English</div>
+                    </div>
+                    <div>
+                        <img src="https://placehold.co/500x750/1e40af/FFFFFF/png?text=Destroyer&font=Roboto" style="width:100%; border-radius:8px; aspect-ratio: 2/3; object-fit: cover;">
+                        <div class="movie-title">Destroyer</div>
+                        <div class="movie-genre">English</div>
+                    </div>
+                     <div>
+                        <img src="https://placehold.co/500x750/15803d/FFFFFF/png?text=Parasite&font=Roboto" style="width:100%; border-radius:8px; aspect-ratio: 2/3; object-fit: cover;">
+                        <div class="movie-title">Parasite</div>
+                        <div class="movie-genre">Korean</div>
+                    </div>
+                     <div>
+                        <img src="https://placehold.co/500x750/0369a1/FFFFFF/png?text=The+Boy+and\nthe+Heron&font=Roboto" style="width:100%; border-radius:8px; aspect-ratio: 2/3; object-fit: cover;">
+                        <div class="movie-title">The Boy</div>
+                        <div class="movie-genre">Japanese</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="data.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
